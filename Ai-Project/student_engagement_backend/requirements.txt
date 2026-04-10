@@ -1,0 +1,22 @@
+# Web Framework & Server
+fastapi[standard]
+uvicorn
+
+# AI & Computer Vision
+opencv-python-headless
+deepface
+retina-face
+tf-keras
+
+# Data Handling
+numpy
+pandas
+pydantic
+python-multipart
+pillow
+reportlab
+
+# Database & Security
+sqlalchemy
+python-jose[cryptography]
+passlib[bcrypt]
